@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: SITE.positioning,
   alternates: { canonical: SITE.url + "/" },
   icons: { icon: "/icon.png", apple: "/apple-touch-icon.png" },
-  openGraph: { siteName: SITE.name, type: "website", locale: "en_IN", url: SITE.url, title: SITE.name, description: SITE.positioning, images: [{ url: "/logo.png", width: 288, height: 288, alt: SITE.name }] },
+  openGraph: { siteName: SITE.name, type: "website", locale: "en_IN", url: SITE.url, title: SITE.name, description: SITE.positioning, images: [{ url: "/og-image.png", width: 1200, height: 630, alt: SITE.name }] },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

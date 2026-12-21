@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="bg-navy-950 text-slate-300">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3">
         <div>
-          <img src="/logo.png" alt="" width={56} height={56} className="mb-3 rounded-lg" />
+          <span className="mb-3 inline-block rounded-lg bg-white px-3 py-2"><img src="/logo.png" alt="" width={140} height={39} className="h-9 w-auto" /></span>
           <p className="font-semibold text-white">{SITE.name}</p>
           <p className="mt-2 text-sm">{SITE.tagline}</p>
           <a className="mt-4 inline-block text-sm text-brand-100 underline" href={`mailto:${SITE.email}`}>{SITE.email}</a>
