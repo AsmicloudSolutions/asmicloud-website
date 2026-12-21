@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button, Section } from "@/components/ui";
 import { CAPABILITIES, CASE_STUDIES, HIGHLIGHTS } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
+import { POSTS } from "@/lib/blog";
 import { SITE } from "@/lib/site";
 
 export const metadata = pageMeta(
@@ -46,6 +47,18 @@ export default function Home() {
               <p className="text-sm font-medium text-navy-800">{c.num === "03" ? "Google Cloud" : c.subtitle}</p>
               <p className="mt-3 flex-1 text-sm">{c.card}</p>
               <Link href={`/case-studies/${c.slug}/`} className="mt-4 text-sm font-semibold text-brand-600">Read the case study →</Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section kicker="Engineering blog" title="Latest technical articles" tone="soft">
+        <ul className="grid gap-5 md:grid-cols-3">
+          {POSTS.slice(0, 3).map((p) => (
+            <li key={p.slug} className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6">
+              <h3 className="text-lg font-semibold"><Link href={`/blog/${p.slug}/`} className="hover:text-brand-600">{p.title}</Link></h3>
+              <p className="mt-2 flex-1 text-sm">{p.description}</p>
+              <Link href="/blog/" className="mt-4 text-sm font-semibold text-brand-600">All articles →</Link>
             </li>
           ))}
         </ul>
