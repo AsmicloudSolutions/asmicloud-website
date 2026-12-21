@@ -1,0 +1,17 @@
+export const SITE = {
+  name: "AsmiCloud Solutions LLP",
+  short: "AsmiCloud Solutions",
+  url: "https://asmicloud.co.in",
+  email: "connect@asmicloud.co.in",
+  tagline: "DevOps at Scale. AI with Purpose.",
+  positioning:
+    "Engineering Secure Cloud Platforms, Intelligent Infrastructure and Reliable Software Delivery.",
+};
+
+export const NAV = [
+  { href: "/services/", label: "Services" },
+  { href: "/services/secure-software-delivery-devsecops/", label: "Secure Delivery" },
+  { href: "/case-studies/", label: "Case Studies" },
+  { href: "/technology/", label: "Technology" },
+  { href: "/contact/", label: "Contact" },
+];
