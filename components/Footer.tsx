@@ -18,7 +18,7 @@ export function Footer() {
           All product and technology names are trademarks of their respective owners and are shown only to describe the technologies we work with. Their use does not imply endorsement by, or affiliation with, those vendors.
         </p>
       </div>
-      <div className="border-t border-white/10 py-4 text-center text-xs text-slate-400">© {new Date().getFullYear()} {SITE.name}. All rights reserved.</div>
+      <div className="border-t border-white/10 py-4 text-center text-xs text-slate-400">© {SITE.founded}–{new Date().getFullYear()} {SITE.name}. Founded in {SITE.founded}. All rights reserved.</div>
     </footer>
   );
 }

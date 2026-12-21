@@ -19,7 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
-        <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email, slogan: SITE.tagline, description: SITE.positioning }} />
+        <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo.png`, email: SITE.email, slogan: SITE.tagline, foundingDate: String(SITE.founded), description: SITE.positioning }} />
         <Header />
         <main id="main">{children}</main>
         <Footer />
