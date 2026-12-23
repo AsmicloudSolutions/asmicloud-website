@@ -3,6 +3,7 @@ export const SITE = {
   short: "AsmiCloud Solutions",
   url: "https://asmicloud.co.in",
   email: "connect@asmicloud.co.in",
+  linkedin: "https://www.linkedin.com/company/asmicloud/",
   founded: 2024,
   tagline: "DevOps at Scale. AI with Purpose.",
   positioning:
